@@ -43,4 +43,4 @@ Ruchit Naik: Embedded Software Engineer (runa7247@colorado.edu)
 Divyesh Patel: Embedded Software Engineer (dipa2655@colorado.edu)  
 
 # Schedule Page  
-Find the project schedule on the link here.  
+Find the project schedule on the link [here](https://github.com/cu-ecen-aeld/final-project-ruchitnaik/wiki/Final-Project-Schedule).  

@@ -36,8 +36,8 @@ Device tree configuration [Link](https://github.com/derekmolloy/boneDeviceTree)
 Socket server implementation from assignment 5 [Link](https://github.com/cu-ecen-aeld/assignments-3-and-later-ruchitnaik/releases/tag/assignment-5-part-2)  
 
 # Source Code Organization  
-* The buildroot implementation and socket program for PC would be hosted on this repo.  
-* The I2C application code and embedded socket implementation for beagle bone black would be hosted on this repo.  
+* The buildroot implementation and socket program for PC would be hosted on this [repo](https://github.com/cu-ecen-aeld/final-project-ruchitnaik).  
+* The I2C application code and embedded socket implementation for beagle bone black would be hosted on this [repo](https://github.com/cu-ecen-aeld/final-project-DivyeshShashikant).  
 
 # Group Overview  
 ## Team Project Members  

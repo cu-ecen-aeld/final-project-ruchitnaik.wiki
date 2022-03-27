@@ -2,13 +2,13 @@
 
 | Target Milestone | Status | Owner | Issue Link |
 |------------------|--------|-------|------------|
-| Sprint 1         | :x:    | Ruchit Naik | Setup Yocto Repository |
-| Sprint 1         | :x:    | Divyesh Patel | I2C Linux Kernel Device Driver |
-| Sprint 2         | :x:    | Ruchit Naik | Socket Program on PC |
-| Sprint 2         | :x:    | Ruchit Naik | Socket Program for Beagle Bone Black |
-| Sprint 2         | :x:    | Divyesh Patel | I2C Linux Kernel Device Driver |
-| Sprint 3         | :x:    | Ruchit Naik | Working on Final Integration |
-| Sprint 3         | :x:    | Divyesh Patel | Working on Final Integration |
+| Sprint 1         | :x: | Ruchit Naik | Hardware bringup with Buildroot |
+| Sprint 1         | :x: | Divyesh Patel | Socket Program on PC |
+| Sprint 2         | :x: | Divyesh Patel | I2C interface for Temperature Senor |
+| Sprint 2         | :x: | Ruchit Naik | Socket Program for Beagle Bone Black |
+| Sprint 2         | :x: | Ruchit Naik | Device tree configuration for Beagle Bone |
+| Sprint 3         | :x: | Divyesh Patel | Working on Final Integration |
+| Sprint 3         | :x: | Ruchit Naik | Working on Final Integration |
 
 ## Status Icons  
 

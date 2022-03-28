@@ -3,8 +3,8 @@
 | Target Milestone | Status | Owner | Issue Link |
 |------------------|--------|-------|------------|
 | Sprint 1         | :x: | Ruchit Naik | Hardware bringup with Buildroot |
-| Sprint 1         | :x: | Divyesh Patel | Socket Program on Beagle Bone Black |
-| Sprint 2         | :x: | Divyesh Patel | I2C interface for Temperature Senor |
+| Sprint 1         | :x: | Divyesh Patel | I2C interface for Temperature Sensor |
+| Sprint 2         | :x: | Divyesh Patel | Socket Program on Beagle Bone Black |
 | Sprint 2         | :x: | Ruchit Naik | Socket Program for PC |
 | Sprint 2         | :x: | Ruchit Naik | Device tree configuration for Beagle Bone |
 | Sprint 3         | :x: | Divyesh Patel | Working on Final Integration |

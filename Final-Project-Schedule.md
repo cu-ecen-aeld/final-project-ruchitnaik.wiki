@@ -2,12 +2,12 @@
 
 | Target Milestone | Status | Owner | Issue Link |
 |------------------|--------|-------|------------|
-| Sprint 1         | :x: | Ruchit Naik | Hardware bringup with Buildroot |
-| Sprint 1         | :x: | Divyesh Patel | I2C interface for Temperature Sensor |
-| Sprint 2         | :x: | Divyesh Patel | Socket Program on Beagle Bone Black |
+| Sprint 1         | :x: | Ruchit Naik | [Hardware bringup with buildroot](https://github.com/cu-ecen-aeld/final-project-ruchitnaik/issues/1) |
+| Sprint 1         | :x: | Divyesh Patel | [I2C interface for Temperature Sensor](https://github.com/cu-ecen-aeld/final-project-ruchitnaik/issues/2) |
 | Sprint 2         | :x: | Ruchit Naik | Socket Program for PC |
-| Sprint 3         | :x: | Divyesh Patel | Working on Final Integration |
+| Sprint 2         | :x: | Divyesh Patel | Socket Program on Beagle Bone Black |
 | Sprint 3         | :x: | Ruchit Naik | Working on Final Integration |
+| Sprint 3         | :x: | Divyesh Patel | Working on Final Integration |
 
 ## Status Icons  
 

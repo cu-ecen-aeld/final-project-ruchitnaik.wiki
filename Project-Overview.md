@@ -1,5 +1,9 @@
 # Overview  
-The goal of our project is to interface temperature sensor with Beagle Bone Black via I2C protocol. The Beagle Bone would send the temperature reading to the PC with Linux environment using a TCP socket based IPC. The end application would have an PC based interface to read the temperature readings over socket.  
+The goal of our project is to interface temperature sensor with Beagle Bone Black via I2C protocol. The Beagle Bone would send the temperature reading to the PC with Linux environment using a TCP socket based IPC. The end application would have an PC based interface to fetch the temperature readings over socket.
+
+## Project Motivation  
+* Learn how to cross-compile application image for a target board and flash it to boot the target.    
+* Implement PoC for PC based interface to control vital sensors (Generally used in industries).
 
 ## Block Diagram  
 ![Block Diagram](https://github.com/cu-ecen-aeld/final-project-ruchitnaik/blob/master/Wiki_Images/System_block_diag.png)

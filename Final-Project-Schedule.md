@@ -3,8 +3,8 @@
 | Target Milestone | Status | Owner | Issue Link |
 |------------------|--------|-------|------------|
 | Sprint 1         | :heavy_check_mark: | Ruchit Naik | [Hardware bringup with buildroot](https://github.com/cu-ecen-aeld/final-project-ruchitnaik/issues/1) |
-| Sprint 1         | :heavy_check_mark: | Divyesh Patel | [I2C interface for Temperature Sensor](https://github.com/cu-ecen-aeld/final-project-ruchitnaik/issues/2) |
-| Sprint 2         | :heavy_check_mark: | Divyesh Patel | [I2C Sensor integration](https://github.com/cu-ecen-aeld/final-project-ruchitnaik/issues/5) |
+| Sprint 1         | :heavy_check_mark: | Divyesh Patel | [I2C interface for Temperature Sensor](https://github.com/cu-ecen-aeld/final-project-DivyeshShashikant/issues/2) |
+| Sprint 2         | :heavy_check_mark: | Divyesh Patel | [I2C Sensor integration](https://github.com/cu-ecen-aeld/final-project-DivyeshShashikant/issues/3) |
 | Sprint 2         | :heavy_check_mark: | Ruchit Naik | [Socket Program for PC](https://github.com/cu-ecen-aeld/final-project-ruchitnaik/issues/4) |
 | Sprint 3         | :heavy_plus_sign: | Divyesh Patel | [Socket Program on Beagle Bone Black](https://github.com/cu-ecen-aeld/final-project-DivyeshShashikant/issues/4) |
 | Sprint 3         | :heavy_plus_sign: | Ruchit Naik | [Command Handling from terminal](https://github.com/cu-ecen-aeld/final-project-ruchitnaik/issues/7) |

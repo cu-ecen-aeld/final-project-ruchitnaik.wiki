@@ -4,9 +4,10 @@
 |------------------|--------|-------|------------|
 | Sprint 1         | :heavy_check_mark: | Ruchit Naik | [Hardware bringup with buildroot](https://github.com/cu-ecen-aeld/final-project-ruchitnaik/issues/1) |
 | Sprint 1         | :heavy_check_mark: | Divyesh Patel | [I2C interface for Temperature Sensor](https://github.com/cu-ecen-aeld/final-project-ruchitnaik/issues/2) |
-| Sprint 2         | :heavy_plus_sign: | Divyesh Patel | [I2C Sensor integration](https://github.com/cu-ecen-aeld/final-project-ruchitnaik/issues/5) |
+| Sprint 2         | :heavy_check_mark: | Divyesh Patel | [I2C Sensor integration](https://github.com/cu-ecen-aeld/final-project-ruchitnaik/issues/5) |
 | Sprint 2         | :heavy_check_mark: | Ruchit Naik | [Socket Program for PC](https://github.com/cu-ecen-aeld/final-project-ruchitnaik/issues/4) |
-| Sprint 2         | :x: | Divyesh Patel | Socket Program on Beagle Bone Black |
+| Sprint 3         | :heavy_plus_sign: | Divyesh Patel | Socket Program on Beagle Bone Black |
+| Sprint 3         | :heavy_plus_sign: | Ruchit Naik | Command Handling from terminal |
 | Sprint 3         | :x: | Ruchit Naik | Working on Final Integration |
 | Sprint 3         | :x: | Divyesh Patel | Working on Final Integration |
 

@@ -1,5 +1,7 @@
 # Overview  
-This page provides an overview of Ruchit's contribution to the AESD Final Project.  
+This page provides an overview of Ruchit's contribution to the AESD Final Project. For the project, I was responsible 
+* to manage and create the custom linux image for BeagleBone Black using Buildroot. 
+* I also developed the client script to send commands to server and receive data along with the timestamps. The application connects to the server IP passed as an argument with the client executable. 
 
 # Video Outline  
 * High level overview of the entire system for the project.
@@ -14,7 +16,7 @@ This page provides an overview of Ruchit's contribution to the AESD Final Projec
 * Challenges faced.
 * Key learning outcomes.
 
-**Link to the video: [Demo Link](https://drive.google.com/drive/u/0/folders/1MPURCLqI3XsoQv96tz51iyCIOhTQO8kf)**
+**Link to the video: [Demo Link](https://drive.google.com/file/d/1lXeJRAziBMajE10BEB5GUqtX2OTRb9u5/view?usp=sharing)**
 
 ## Challenges faced  
 Some of the crucial challenges which I faced during the development of the project are listed below:  

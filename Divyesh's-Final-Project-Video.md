@@ -1,5 +1,7 @@
 # Overview
-This page provides an overview of Divyesh's contribution to the AESD Final Project
+This page provides an overview of Divyesh's contribution to the AESD Final Project  
+
+DEMO [Link](https://drive.google.com/file/d/1kjWS6c8AVEJ_v9RDEzxF3huZZwelaCh6/view?usp=sharing)
 
 # Video Outline
 
@@ -11,8 +13,9 @@ This page provides an overview of Divyesh's contribution to the AESD Final Proje
 
 2. Setting up a server-client connection wherein the BeagleBone Black board acts as a server that sends the current temperature values of the TMP102 sensor to the client upon receiving correct client commands.
 
-Eg. READC to display temperature values in Celsius  
-  READF to display temperature values in Fahrenheit
+Eg. 
+* READC to display temperature values in Celsius  
+* READF to display temperature values in Fahrenheit
 
 
 ## Challenges faced  

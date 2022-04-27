@@ -4,6 +4,9 @@ This page provides an overview of Ruchit's contribution to the AESD Final Projec
 * I also developed the client script to send commands to server and receive data along with the timestamps. The application connects to the server IP passed as an argument with the client executable. 
 
 # Video Outline  
+
+**Link to the video: [Demo Link](https://drive.google.com/file/d/1lXeJRAziBMajE10BEB5GUqtX2OTRb9u5/view?usp=sharing)**
+
 * High level overview of the entire system for the project.
 * Tasks accomplished in each sprint as an contribution to the project.
 * Project demo
@@ -16,7 +19,6 @@ This page provides an overview of Ruchit's contribution to the AESD Final Projec
 * Challenges faced.
 * Key learning outcomes.
 
-**Link to the video: [Demo Link](https://drive.google.com/file/d/1lXeJRAziBMajE10BEB5GUqtX2OTRb9u5/view?usp=sharing)**
 
 ## Challenges faced  
 Some of the crucial challenges which I faced during the development of the project are listed below:  
